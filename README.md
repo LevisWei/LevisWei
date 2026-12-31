@@ -1,4 +1,4 @@
-# Wei Lei
+# Lei Wei
 
 Affiliation: Xidian University
 Research interests: computer vision
